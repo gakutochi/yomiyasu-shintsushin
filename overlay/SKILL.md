@@ -54,7 +54,7 @@ nanaism/yomiyasu（MIT License）を、全プロジェクト共通の文章チ�
 依頼が「チェック」「点検」「確認」「レビュー」の場合、または指定が無い場合はこのモードで動きます。本文は書き直さず、指摘一覧だけを返します。
 
 1. 対象テキストを作業ディレクトリに `check_target.md` として保存する。
-2. 上流lintと共通ルールl intを実行する。体言止めを許容する媒体（媒体スキルに規定がある場合）は `--allow-taigen` を付ける。
+2. 上流lintと共通ルールlintを実行する。体言止めを許容する媒体（媒体スキルに規定がある場合）は `--allow-taigen` を付ける。
 
 ```bash
 python3 $SKILL_DIR/scripts/yomiyasu_lint.py --doc-type article check_target.md   # 種類は第1節の表で決める。なければ省く
