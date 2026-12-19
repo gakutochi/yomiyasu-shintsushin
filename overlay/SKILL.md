@@ -4,9 +4,9 @@ description: 日本語の文章からAI生成特有の不自然さ（非生物�
 license: MIT
 metadata:
   upstream: https://github.com/nanaism/yomiyasu
-  upstream-version: '3.5.1'
-  upstream-commit: 'f0b626fd7f7a4d466e0f6c6abb31dcd282c1164b'
-  local-version: '3.5.1-shintsushin.2'
+  upstream-version: '3.6.0'
+  upstream-commit: 'd0cb703cbca12320bbd800bd7a3ec3fd35a03288'
+  local-version: '3.6.0-shintsushin.1'
 ---
 
 # yomiyasu（シンツウシン運用版）
